@@ -13,11 +13,6 @@
     "turbo": "^2.5.8",
     "typescript": "5.9.2"
   },
-  "optionalDependencies": {
-    "lightningcss-linux-arm64-musl": "*",
-    "lightningcss-linux-x64-gnu": "*",
-    "lightningcss-linux-x64-musl": "*"
-  },
   "engines": {
     "node": ">=18"
   },
